@@ -25,7 +25,7 @@ datasets:
 vm:
   image: wkvmzi77krww8cmeg9ac:faae3b6a-1cf6-462c-8cba-bc9f705fe556
   cpu: 2
-  memory_gb: 8
+  memory_gb: 4
   disk_gb: 50
 skills:
   - name: explore-iris
