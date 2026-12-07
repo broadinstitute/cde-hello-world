@@ -5,13 +5,14 @@ CDE Workbench. It shows how a launchable CDE combines three pieces:
 
 - A **public GitHub repository** (`https://github.com/broadinstitute/cde-hello-world`)
   with small Python scripts in `scripts/`.
-- A **read-only GCS dataset** at `gs://cde-hello-world` (mounted in the sandbox at
-  `/home/user/mnt/cde-hello-world/`).
-- A **cloud coding agent** that can run those scripts against the mounted data and
+- A **read-only GCS dataset** at `gs://cde-hello-world`. `iris.csv` is listed under
+  `stage` in `cde.yaml`, so each session starts with a copy at
+  `~/data/cde-hello-world/iris.csv`.
+- A **cloud coding agent** that can run those scripts against that copy and
   save figures under `~/experiments`.
 
 The `bucket/` directory holds files intended for the GCS bucket (`iris.csv` and
-`README.md`). The scripts default to the mount path above; pass `--csv` when running
+`README.md`). The scripts default to the staged copy above; pass `--csv` when running
 locally against `bucket/iris.csv`. Run them through `uv` so their inline dependencies
 are installed automatically:
 

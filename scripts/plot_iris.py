@@ -16,7 +16,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 
-DEFAULT_CSV = Path("/home/user/mnt/cde-hello-world/iris.csv")
+DEFAULT_CSV = Path("/home/user/data/cde-hello-world/iris.csv")
 DEFAULT_OUT = Path.home() / "experiments" / "iris_sepal_scatter.png"
 
 

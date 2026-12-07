@@ -14,13 +14,13 @@ from pathlib import Path
 
 import pandas as pd
 
-DEFAULT_CSV = Path("/home/user/mnt/cde-hello-world/iris.csv")
+DEFAULT_CSV = Path("/home/user/data/cde-hello-world/iris.csv")
 
 
 def main() -> None:
     """Load Iris CSV and print a short text summary to stdout.
 
-    Inputs: optional ``--csv`` path (defaults to the CDE mount).
+    Inputs: optional ``--csv`` path (defaults to the copy staged in the CDE).
     Output: none; prints summary lines.
     """
     parser = argparse.ArgumentParser(description=__doc__)
