@@ -16,7 +16,7 @@ repository:
   default_ref: main
 datasets:
   - id: iris-gcs
-    uri: gs://cde-hello-world
+    uri: gs://broad-voa-cde-hello-world
     read_only: true
     description: >-
       Classic Iris flower measurements (150 rows) for a universal data-science
@@ -36,20 +36,20 @@ skills:
     content: |-
       # Explore Iris
 
-      1. Data is at `~/data/cde-hello-world/iris.csv`, copied from
-         `gs://cde-hello-world` when the session starts
+      1. Data is at `~/data/broad-voa-cde-hello-world/iris.csv`, copied from
+         `gs://broad-voa-cde-hello-world` when the session starts
          (columns: sepal_length, sepal_width, petal_length, petal_width, species).
-         If it is missing, run `cde-gcs stage gs://cde-hello-world/iris.csv`.
+         If it is missing, run `cde-gcs stage gs://broad-voa-cde-hello-world/iris.csv`.
       2. Code lives in `~/workspace/cde-hello-world` under `scripts/`.
       3. Prefer running `scripts/summarize_iris.py` and `scripts/plot_iris.py`
          before inventing new analysis.
-      4. Never modify `~/data/cde-hello-world`. Save every figure, table, and
+      4. Never modify `~/data/broad-voa-cde-hello-world`. Save every figure, table, and
          image under `~/experiments`.
 prompt:
   system: |-
     The code is in `~/workspace/cde-hello-world`.
-    The Iris data is at `~/data/cde-hello-world/iris.csv` (staged from
-    `gs://cde-hello-world` at startup; `cde-gcs stage` copies anything else).
+    The Iris data is at `~/data/broad-voa-cde-hello-world/iris.csv` (staged from
+    `gs://broad-voa-cde-hello-world` at startup; `cde-gcs stage` copies anything else).
     Never modify it.
     Save every generated figure, table, and image to `~/experiments`.
   suggested:
@@ -70,8 +70,8 @@ resources:
     title: Iris dataset
     description: >-
       Classic Iris flower measurements. Read-only.
-    href: https://console.cloud.google.com/storage/browser/cde-hello-world?project=broad-dsp-eng-tools
-    location: gs://cde-hello-world
+    href: https://console.cloud.google.com/storage/browser/broad-voa-cde-hello-world?project=broad-voa-datasets
+    location: gs://broad-voa-cde-hello-world
     facts:
       - 150 rows
       - 4 numeric features
