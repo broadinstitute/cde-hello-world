@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pandas as pd
 
-DEFAULT_CSV = Path("/home/user/data/cde-hello-world/iris.csv")
+DEFAULT_CSV = Path("/home/user/data/broad-voa-cde-hello-world/iris.csv")
 
 
 def main() -> None:
